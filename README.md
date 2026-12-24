@@ -1,36 +1,47 @@
-# Wesley Luiz
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.svg">
+  <img src="assets/banner-claro.svg" alt="Wesley Luiz, analista de dados. Oracle SQL, Winthor, Power BI e Grafana." width="100%">
+</picture>
 
-**Analista de dados | Oracle SQL, Winthor (TOTVS), Grafana e Power BI**
+Escrevo as consultas que transformam o ERP em resposta: quem compra mais, o que parou de vender e o que há de fato em estoque. Hoje faço isso na **Comal Comércio**, em Recife, e curso Análise e Desenvolvimento de Sistemas na UNIFAFIRE.
 
-Transformo os dados do ERP em relatórios que a equipe comercial, de compras e de estoque usa no dia a dia. Trabalho na Comal Comércio, em Recife, e curso Análise e Desenvolvimento de Sistemas na UNIFAFIRE (conclusão em jul/2027).
+**[Ver portfólio](https://portifolio-silk-eta-42.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/wesley-luiz-7a791b24b/)** &nbsp;·&nbsp; Aberto a vagas em análise de dados e banco de dados
 
-Também desenvolvo sistemas web com Next.js, TypeScript e Supabase para a 2ª Igreja Batista de Areias, onde lidero a equipe de comunicação.
+## Como eu penso um relatório
 
-**Busco vagas de analista de dados ou de banco de dados.**
+**Pergunta:** quais poucos clientes concentram a maior parte do faturamento?
 
-[Portfólio](https://portifolio-silk-eta-42.vercel.app) · [LinkedIn](https://www.linkedin.com/in/wesley-luiz-7a791b24b/)
+```sql
+WITH vendas_cliente AS (
+  SELECT cliente, SUM(valor) AS total
+  FROM vendas
+  GROUP BY cliente
+), acumulado AS (
+  SELECT cliente, total,
+         100.0 * SUM(total) OVER (ORDER BY total DESC, cliente ROWS UNBOUNDED PRECEDING)
+               / SUM(total) OVER () AS pct
+  FROM vendas_cliente
+)
+SELECT cliente, total,
+       CASE WHEN pct <= 80 THEN 'A' WHEN pct <= 95 THEN 'B' ELSE 'C' END AS classe
+FROM acumulado
+ORDER BY total DESC;
+```
 
-## O que faço com dados
-
-- **Curva ABC de clientes:** quais clientes concentram o faturamento e com que margem (window functions).
-- **Comparativos anuais** por vendedor, cliente e produto, já descontando devoluções (CTEs).
-- **Estoque disponível para venda:** estoque gerencial menos reservado e bloqueado.
-
-Os relatórios da empresa são confidenciais. No [portfólio](https://portifolio-silk-eta-42.vercel.app) há uma Curva ABC interativa com dados fictícios.
+[Teste esta Curva ABC no portfólio](https://portifolio-silk-eta-42.vercel.app), com dados fictícios.
 
 ## Projetos
 
-| Projeto | O que resolve | Tecnologias |
-|---|---|---|
-| [Recadastro de Membros 2IBA](https://github.com/wesley-luiz03/Forms2iba) | Substitui a digitação manual de cerca de 500 cadastros e exporta no formato do sistema da igreja | Next.js, TypeScript, Supabase |
-| [Site da 2IBA](https://github.com/wesley-luiz03/2ibaweb) | Agenda, boletim, galeria e transmissões da igreja | Next.js, TypeScript, Tailwind CSS |
-| [SinalAberto](https://github.com/wesley-luiz03/sinalAberto) | Reporte de semáforos com problema em Recife, com mapa em tempo real | Next.js, Supabase, Leaflet |
-| [Automação de Escala](https://github.com/wesley-luiz03/Automacao-Escala-iGreja) | Monta a escala de voluntários a partir de uma planilha | Google Apps Script |
+| | |
+|---|---|
+| **[Painel de vendas](https://github.com/wesley-luiz03/gostosao)** | Lê planilhas CSV e mostra as vendas por dia, semana, mês e ano.<br>`Node.js` `Express` |
+| **[Recadastro de membros](https://github.com/wesley-luiz03/Forms2iba)** | Substitui a digitação manual de cerca de 500 cadastros e exporta em XLSX, SQL e PDF.<br>`Next.js` `TypeScript` `PostgreSQL` |
+| **[SinalAberto](https://github.com/wesley-luiz03/sinalAberto)** | Mapa em tempo real dos semáforos com problema em Recife.<br>`Next.js` `Supabase` `Leaflet` |
+| **[Automação de escala](https://github.com/wesley-luiz03/Automacao-Escala-iGreja)** | Monta a escala de voluntários a partir de uma planilha.<br>`Google Apps Script` |
+| **[Site da 2IBA](https://github.com/wesley-luiz03/2ibaweb)** | Agenda, boletim, galeria e transmissões da igreja.<br>`Next.js` `Tailwind CSS` |
 
-## Tecnologias
+## Ferramentas
 
-**Dados:** Oracle SQL, PostgreSQL (Supabase), Excel, Power BI, Grafana, Python
-
-**Web:** TypeScript, JavaScript, Next.js, React, Tailwind CSS
-
-**Ferramentas:** Git, Docker, Winthor (TOTVS)
+**Dados** &nbsp; Oracle SQL, PostgreSQL, Power BI, Grafana, Excel, Python<br>
+**Web** &nbsp; TypeScript, Next.js, React, Supabase<br>
+**Rotina** &nbsp; Winthor (TOTVS), Git, Docker

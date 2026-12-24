@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Wesley Luiz, analista de dados. Ao lado, uma Curva ABC com dados fictícios." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>.c{stroke-dasharray:900;animation:d 1.8s ease-out both}@keyframes d{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.c{animation:none}}</style>
+<rect x="1" y="1" width="1198" height="398" rx="16" fill="#0c1512" stroke="#22332a"/>
+<text x="64" y="172" font-size="76" font-weight="700" letter-spacing="-2" fill="#eef5f1">Wesley Luiz</text>
+<text x="66" y="226" font-size="34" font-weight="600" fill="#4fd08c">Analista de dados</text>
+<text x="66" y="284" font-size="25" fill="#a3b5ab">Oracle SQL, Winthor, Power BI e Grafana</text>
+<line x1="690" y1="142" x2="1130" y2="142" stroke="#33463c" stroke-width="2" stroke-dasharray="6 7"/>
+<text x="1130" y="172" text-anchor="end" font-size="22" fill="#a3b5ab">80%</text>
+<rect x="694.0" y="181.6" width="28.7" height="136.4" rx="3" fill="#1f9d5f"/><rect x="730.7" y="204.8" width="28.7" height="113.2" rx="3" fill="#1f9d5f"/><rect x="767.3" y="229.6" width="28.7" height="88.4" rx="3" fill="#1f9d5f"/><rect x="804.0" y="246.1" width="28.7" height="71.9" rx="3" fill="#1f9d5f"/><rect x="840.7" y="264.8" width="28.7" height="53.2" rx="3" fill="#1f9d5f"/><rect x="877.3" y="274.5" width="28.7" height="43.5" rx="3" fill="#2c6847"/><rect x="914.0" y="285.0" width="28.7" height="33.0" rx="3" fill="#2c6847"/><rect x="950.7" y="294.8" width="28.7" height="23.2" rx="3" fill="#2c6847"/><rect x="987.3" y="300.0" width="28.7" height="18.0" rx="3" fill="#25402f"/><rect x="1024.0" y="305.3" width="28.7" height="12.7" rx="3" fill="#25402f"/><rect x="1060.7" y="309.8" width="28.7" height="8.2" rx="3" fill="#25402f"/><rect x="1097.3" y="312.8" width="28.7" height="5.2" rx="3" fill="#25402f"/>
+<line x1="690" y1="318" x2="1130" y2="318" stroke="#33463c" stroke-width="2"/>
+<path class="c" d="M708.3 268.6 L745.0 227.6 L781.7 195.5 L818.3 169.4 L855.0 150.1 L891.7 134.4 L928.3 122.4 L965.0 114.0 L1001.7 107.5 L1038.3 102.9 L1075.0 99.9 L1111.7 98.0" fill="none" stroke="#4fd08c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="782" y="354" text-anchor="middle" font-size="24" font-weight="700" fill="#eef5f1">A</text><text x="928" y="354" text-anchor="middle" font-size="24" font-weight="700" fill="#eef5f1">B</text><text x="1057" y="354" text-anchor="middle" font-size="24" font-weight="700" fill="#eef5f1">C</text>
+<text x="690" y="66" font-size="22" fill="#a3b5ab">Curva ABC de clientes (dados fictícios)</text>
+</svg>
