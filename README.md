@@ -3,7 +3,7 @@
   <img src="assets/banner-claro.svg" alt="Wesley Luiz, analista de dados. Oracle SQL, Winthor, Power BI e Grafana." width="100%">
 </picture>
 
-Escrevo as consultas que transformam o ERP em resposta: quem compra mais, o que parou de vender e o que há de fato em estoque. Hoje faço isso na **Comal Comércio**, em Recife, e curso Análise e Desenvolvimento de Sistemas na UNIFAFIRE.
+Escrevo as consultas que transformam o ERP em resposta: quem compra mais, quais produtos caíram e o que há de fato em estoque. Hoje faço isso na **Comal Comércio**, em Recife, e curso Análise e Desenvolvimento de Sistemas na UNIFAFIRE.
 
 **[Ver portfólio](https://portifolio-silk-eta-42.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/wesley-luiz-7a791b24b/)** &nbsp;·&nbsp; Aberto a vagas em análise de dados e banco de dados
 
